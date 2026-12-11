@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f5ef">
+    <meta name="description" content="Plan your stay at Marea Cove, ask our island team a question, and find your way to our North Malé Atoll retreat.">
+    <title>Plan your stay — Marea Cove</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <script src="main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="top">
+      <a class="brand" href="index.html#top" aria-label="Marea Cove home"><span class="brand-mark" aria-hidden="true">M</span><span class="brand-name">marea <span>cove</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sr-only">Open navigation</span><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="rooms.html">Stay</a><a href="experience.html">Experience</a><a href="gallery.html">Gallery</a><a href="contact.html" aria-current="page">Find us</a><a class="nav-cta" href="contact.html#enquire">Plan your stay <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero page-hero" aria-labelledby="hero-title">
+        <img class="hero-image" src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&amp;fit=crop&amp;w=1800&amp;q=85" alt="Aerial view over a turquoise tropical lagoon">
+        <div class="hero-shade"></div>
+        <div class="hero-content"><p class="eyebrow hero-eyebrow"><span></span> Your island story starts here</p><h1 id="hero-title">Shall we save<br>you a <em>sunset?</em></h1><p class="hero-copy">Tell us a little about the escape you're dreaming of.</p></div>
+        <div class="hero-note"><span>We're here to help</span><span>Somewhere in the Maldives</span></div>
+      </section>
+      <section class="enquiry section-pad" id="enquire">
+        <div class="enquiry-intro">
+          <p class="eyebrow">A little note to the island</p>
+          <h2>Let's plan<br>your <em>escape.</em></h2>
+          <p>Tell us a little about the holiday you're dreaming of. Our island team will help you find your feet — and your favourite room.</p>
+          <div class="enquiry-contact"><span>Rather talk it through?</span><a href="mailto:hello@mareacove.example">hello@mareacove.example</a></div>
+        </div>
+        <form class="enquiry-form" id="enquiry-form">
+          <div class="form-row">
+            <label>Your name<input name="name" autocomplete="name" placeholder="How should we say hello?" required></label>
+            <label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+          </div>
+          <div class="form-row">
+            <label>Arrival<input name="arrival" type="date" required></label>
+            <label>Departure<input name="departure" type="date" required></label>
+          </div>
+          <label>Who's coming along?
+            <select name="guests" required>
+              <option value="" disabled selected>Select your party</option>
+              <option>Just the two of us</option>
+              <option>3–4 guests</option>
+              <option>5–6 guests</option>
+              <option>7 or more guests</option>
+            </select>
+          </label>
+          <label>Anything else on your mind? <span class="optional">(optional)</span><textarea name="message" rows="3" placeholder="A room you're curious about, an occasion, or a question…"></textarea></label>
+          <button class="button button-dark submit-button" type="submit">Send an enquiry <span aria-hidden="true">↗</span></button>
+          <p class="form-note">Enquiry only — your dates aren't reserved until confirmed by our team.</p>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+      <section class="location" id="location">
+        <div class="location-photo"><img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&amp;fit=crop&amp;w=1500&amp;q=80" alt="Aerial view over a turquoise tropical lagoon" loading="lazy"><span class="location-stamp">Worth the<br>journey.</span></div>
+        <div class="location-copy">
+          <p class="eyebrow">A little beyond the everyday</p>
+          <h2>Out here,<br>the world <em>softens.</em></h2>
+          <p>Marea Cove sits in the heart of the Maldives' North Malé Atoll, a world away — and wonderfully easy to reach.</p>
+          <div class="location-detail"><span>Getting here</span><span>35-minute speedboat ride from Velana International Airport (MLE)</span></div>
+          <a class="text-link" href="https://maps.google.com/?q=North+Male+Atoll+Maldives" target="_blank" rel="noreferrer">Find us on the map <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-top">
+        <a class="brand footer-brand" href="index.html#top" aria-label="Marea Cove home"><span class="brand-mark" aria-hidden="true">M</span><span class="brand-name">marea <span>cove</span></span></a>
+        <p>Leave the rush behind.<br>We'll meet you by the water.</p>
+        <a class="footer-email" href="mailto:hello@mareacove.example">hello@mareacove.example <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="footer-bottom"><span>© <span id="current-year"></span> Marea Cove</span><span>Made for the moments in between.</span><a href="#top">Back to the top ↑</a></div>
+    </footer>
+  </body>
+</html>
